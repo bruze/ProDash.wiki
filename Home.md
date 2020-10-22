@@ -6,5 +6,5 @@ ProDash viene de Products Dashboard. Mi idea fue utilizar la función principal 
 - Visualización de productos como grilla o lista
 - Marcar productos como favoritos
 
-Para ver los detalles de implementación recomiendo seguir por la página de arquitectura
+Para ver los detalles de implementación recomiendo seguir por la página de [arquitectura](https://github.com/bruze/ProDash/wiki/Arquitectura)
 
