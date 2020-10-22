@@ -8,3 +8,8 @@ ProDash viene de Products Dashboard. Mi idea fue utilizar la función principal 
 
 Para ver los detalles de implementación recomiendo seguir por la página de [arquitectura](https://github.com/bruze/ProDash/wiki/Arquitectura)
 Algunas cosas quedaron afuera por problemas de tiempos, están [aquí](https://github.com/bruze/ProDash/wiki/Lo-que-quedó-afuera)
+
+Para manejar las dependencias usé CocoaPods, las que usé son:
+
+- RealmSwift: Pensado en la feature de ingresar con un alias que [quedó fuera](https://github.com/bruze/ProDash/wiki/Lo-que-quedó-afuera)
+- Kingfisher: Para descarga asíncrona de imágenes
