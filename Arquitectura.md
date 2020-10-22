@@ -26,3 +26,14 @@ al principio del flujo de su coordinator correspondiente, ya que los flujos pued
 y por otro lado el sistema lineal de los _children_ de los controller no me permite un manejo como árbol de los mismos. 
 Si bien pensaba en algo más robusto para los efectos de esta prueba lo simplifiqué y básicamente cuando se detecta
 que uno de estos controladores se saca del stack de navegación, se elimina su coordinator como hijo del main
+
+## PROGRAMACION REACTIVA
+
+Si bien estoy acostumbrado a usar _RxSwift_, hace tiempo vengo leyendo sobre _Combine_ y al tener los conceptos de base
+de RFP claros me animé a utilizarlo, evitando así el peso de la librería nombrada al principio
+
+La verdad fue una buena experiencia y en el futuro salvo requerimiento del proyecto voy a continuar con Combine. Si bien
+por temas de tiempo algunas cosas las hice usando delegates, intenté bindear lo más que pude los ViewModels a los Controller
+
+También al adentrarme en Combine quise ver en acción los diffable data source, por lo que la carga en la colección de productos
+se hace mediante estos
