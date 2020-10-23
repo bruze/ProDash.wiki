@@ -8,6 +8,7 @@ ProDash viene de Products Dashboard. Mi idea fue utilizar la función principal 
 - Ingreso con alias para persistir el progreso (a modo de user system local muy básico)
 
 Para ver los detalles de implementación recomiendo seguir por la página de [arquitectura](https://github.com/bruze/ProDash/wiki/Arquitectura)
+Por otro lado una descripción simple de las [pantallas](https://github.com/bruze/ProDash/wiki/Navegación) que componen los flujos
 Algunas cosas quedaron afuera por problemas de tiempos, están [aquí](https://github.com/bruze/ProDash/wiki/Lo-que-quedó-afuera)
 
 Para manejar las dependencias usé CocoaPods, las que usé son:
