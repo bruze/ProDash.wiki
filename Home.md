@@ -14,3 +14,5 @@ Para manejar las dependencias usé CocoaPods, las que usé son:
 
 - RealmSwift: Pensado en la feature de ingresar con un alias que [quedó fuera](https://github.com/bruze/ProDash/wiki/Lo-que-quedó-afuera)
 - Kingfisher: Para descarga asíncrona de imágenes
+
+En la sección [Tests](https://github.com/bruze/ProDash/wiki/Tests) está lo relacionado a la calidad de la app
