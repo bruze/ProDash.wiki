@@ -5,6 +5,7 @@ ProDash viene de Products Dashboard. Mi idea fue utilizar la función principal 
 - Paginado de productos (pull-to-refresh)
 - Visualización de productos como grilla o lista
 - Marcar productos como favoritos
+- Ingreso con alias para persistir el progreso (a modo de user system local muy básico)
 
 Para ver los detalles de implementación recomiendo seguir por la página de [arquitectura](https://github.com/bruze/ProDash/wiki/Arquitectura)
 Algunas cosas quedaron afuera por problemas de tiempos, están [aquí](https://github.com/bruze/ProDash/wiki/Lo-que-quedó-afuera)
